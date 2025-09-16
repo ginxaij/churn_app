@@ -1,0 +1,13 @@
+dataset_path: "data/raw/telco.csv"
+model_path: "models/churn_pipeline.pkl"
+metrics_path: "reports/metrics.json"
+log_path: "data/predictions_log.csv"
+threshold: 0.5
+
+# threshold: 0.5
+# dataset_path: "C:/Users/leeji/OneDrive/Documents/Data Projects/churn_app/churn_app/data/raw/telco.csv"
+# model_path: "C:/Users/leeji/OneDrive/Documents/Data Projects/churn_app/churn_app/models/churn_pipeline.pkl"
+# metrics_path: "C:/Users/leeji/OneDrive/Documents/Data Projects/churn_app/churn_app/reports/metrics.json"
+# log_path: "C:/Users/leeji/OneDrive/Documents/Data Projects/churn_app/churn_app/data/predictions_log.csv"
+# random_state: 42
+# test_size: 0.2
